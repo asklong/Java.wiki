@@ -27,3 +27,8 @@ Can you override a private or static method in Java?
 6. What is Function Overriding and Overloading in Java ?  
 * Method overloading in Java occurs when two or more methods **in the same class** have the exact **same name**, but **different parameters**. 
 * method overriding is defined as the case **when a child class redefines the same method as a parent class**. Overridden methods must have the **same name, argument list, and return type**. The overriding method may not limit the access of the method it overrides.
+8. Does Java support multiple inheritance ?   
+* No, Java does not support multiple inheritance. 
+* Each class is able to extend only on one class, but is able to implement **more than one interfaces**.
+7. What is a Constructor, Constructor Overloading in Java and Copy-Constructor?   
+* A constructor gets invoked when a new object is created. Every class has a constructor. In case the programmer does not provide a constructor for a class, the Java compiler (Javac) creates a default constructor for that class. The constructor overloading is similar to method overloading in Java. Different constructors can be created for a single class. **Each constructor must have its own unique parameter list**. Finally, Java does support copy constructors like C++, but the difference lies in the fact that Java doesn’t create a default copy constructor if you don’t write your own.
