@@ -23,7 +23,7 @@ Can you override a private or static method in Java?
     boolean
     char
 
-* Autoboxing is the automatic conversion made by the Java compiler between the primitive types and their corresponding object wrapper classes. For example, the compiler converts an int to an Integer, a double to a Double, and so on. If the conversion goes the other way, this operation is called unboxing.
+* Autoboxing is the **automatic conversion made by the Java compiler** between the primitive types and their corresponding object wrapper classes. For example, the compiler converts an int to an Integer, a double to a Double, and so on. If the conversion goes the other way, this operation is called unboxing.
 6. What is Function Overriding and Overloading in Java ?  
 * Method overloading in Java occurs when two or more methods **in the same class** have the exact **same name**, but **different parameters**. 
 * method overriding is defined as the case **when a child class redefines the same method as a parent class**. Overridden methods must have the **same name, argument list, and return type**. The overriding method may not limit the access of the method it overrides.
