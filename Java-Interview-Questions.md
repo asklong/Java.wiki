@@ -1,3 +1,5 @@
+https://www.javacodegeeks.com/2014/04/java-interview-questions-and-answers.html
+
 1. What is JVM? Why is Java called the “Platform Independent Programming Language”?   
 * A Java virtual machine (JVM) is a virtual machine that can execute **Java bytecode**.   
 * Each Java source file is compiled into a bytecode file, which is executed by the JVM.
@@ -31,4 +33,21 @@ Can you override a private or static method in Java?
 * No, Java does not support multiple inheritance. 
 * Each class is able to extend only on one class, but is able to implement **more than one interfaces**.
 7. What is a Constructor, Constructor Overloading in Java and Copy-Constructor?   
-* A constructor gets invoked when a new object is created. Every class has a constructor. In case the programmer does not provide a constructor for a class, the Java compiler (Javac) creates a default constructor for that class. The constructor overloading is similar to method overloading in Java. Different constructors can be created for a single class. **Each constructor must have its own unique parameter list**. Finally, Java does support copy constructors like C++, but the difference lies in the fact that Java doesn’t create a default copy constructor if you don’t write your own.
+* A constructor gets invoked when a new object is created. Every class has a constructor. In case the programmer does not provide a constructor for a class, the Java compiler (Javac) creates a default constructor for that class. The constructor overloading is similar to method overloading in Java. Different constructors can be created for a single class. **Each constructor must have its own unique parameter list**. Finally, Java does support copy constructors like C++, but the difference lies in the fact that Java doesn’t create a default copy constructor if you don’t write your own.  
+8. an Interface and an Abstract class  
+
+- Abstract class is one which can't be instantiated, i.e. its object cannot be created.
+
+- Abstract method are method's declaration without its definition.
+
+- A Non-abstract class can only have Non-abstract methods.
+
+- An Abstract class can have both the Non-abstract as well as Abstract methods.
+
+- If the Class has an Abstract method then the class must also be Abstract.
+
+- An Abstract method must be implemented by the very first Non-Abstract sub-class.
+
+- Abstract class in Design patterns are used to encapsulate the behaviors that keeps changing.
+
+An interface is an empty shell. There are only the signatures of the methods, which implies that the methods do not have a body. The interface can't do anything. It's just a pattern.
